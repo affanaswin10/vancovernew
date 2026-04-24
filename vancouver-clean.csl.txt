@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text" default-locale="en-US">
+  <info>
+    <title>Vancouver Clean No DOI</title>
+    <id>http://www.zotero.org/styles/vancouver-clean-no-doi-2026</id>
+    <link href="http://www.zotero.org/styles/vancouver-clean-no-doi-2026" rel="self"/>
+    <link href="https://www.nlm.nih.gov/bsd/uniform_requirements.html" rel="documentation"/>
+    <author>
+      <name>Custom</name>
+    </author>
+    <category citation-format="numeric"/>
+    <category field="medicine"/>
+    <summary>Clean Vancouver without DOI and URL</summary>
+    <updated>2026-04-24T00:00:00+00:00</updated>
+  </info>
+
+  <macro name="author">
+    <names variable="author" delimiter=", " suffix=". ">
+      <name name-as-sort-order="all"/>
+      <et-al/>
+    </names>
+  </macro>
+
+  <macro name="title">
+    <text variable="title"/>
+  </macro>
+
+  <macro name="journal">
+    <text variable="container-title" form="short" font-style="italic"/>
+  </macro>
+
+  <macro name="year">
+    <date variable="issued">
+      <date-part name="year"/>
+    </date>
+  </macro>
+
+  <citation collapse="citation-number">
+    <layout vertical-align="sup">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+
+  <bibliography et-al-min="4" et-al-use-first="3">
+    <layout suffix=".">
+      <text variable="citation-number" suffix=". "/>
+      <text macro="author"/>
+      <text macro="title" suffix=". "/>
+      <group>
+        <text macro="journal" suffix=" "/>
+        <text macro="year"/>
+        <text value=";"/>
+        <text variable="volume"/>
+        <text variable="issue" prefix="(" suffix=")"/>
+        <text value=":"/>
+        <text variable="page"/>
+      </group>
+    </layout>
+  </bibliography>
+
+</style>
